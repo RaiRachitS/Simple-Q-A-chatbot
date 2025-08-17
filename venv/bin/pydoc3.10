@@ -1,0 +1,5 @@
+#!/Users/rachitsinha/Downloads/LangChain_UdemyTutorial/E2E_QA_chatBot/venv/bin/python3.10
+
+import pydoc
+if __name__ == '__main__':
+    pydoc.cli()

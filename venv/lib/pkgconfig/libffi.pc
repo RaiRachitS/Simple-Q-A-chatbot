@@ -1,0 +1,11 @@
+prefix=/Users/rachitsinha/Downloads/LangChain_UdemyTutorial/E2E_QA_chatBot/venv
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+toolexeclibdir=${libdir}
+includedir=/Users/rachitsinha/Downloads/LangChain_UdemyTutorial/E2E_QA_chatBot/venv/include
+
+Name: libffi
+Description: Library supporting Foreign Function Interfaces
+Version: 3.4.4
+Libs: -L${toolexeclibdir} -lffi
+Cflags: -I${includedir}
